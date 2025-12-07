@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <circle cx="40" cy="40" r="35" fill="#E8D4B8" stroke="#8B7355" stroke-width="2"/>
+  <path d="M40 25 C35 25 30 30 30 35 C30 40 35 45 40 50 C45 45 50 40 50 35 C50 30 45 25 40 25 Z M40 38 C38 38 36 36 36 34 C36 32 38 30 40 30 C42 30 44 32 44 34 C44 36 42 38 40 38 Z" fill="#8B7355"/>
+  <text x="40" y="68" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8B7355">選ぶ</text>
+</svg>
